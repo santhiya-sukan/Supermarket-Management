@@ -1,0 +1,352 @@
+/* ====== COLOR VARIABLES ====== */
+:root {
+  --wood-color: #8B4513;
+  --wood-hover: white;
+}
+
+/* ====== General body styling ====== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* ====== Header styling with wood tone and flex layout ====== */
+.app-header {
+  background-color: var(--wood-color);
+  padding: 20px 30px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 900;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Title centered between logout and back buttons */
+.header-title {
+  flex-grow: 1;
+  text-align: center;
+  margin: 0;
+  color: white !important;
+}
+.category-page {
+ 
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.category-content {
+  background-color: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 10px;
+}
+.light-row {
+  background-color: #fefefe;
+}
+
+.dark-row {
+  background-color: #e96868;
+}
+/* Highlighted table header for specific columns */
+.ant-table-thead > tr > th.highlight-header {
+  background-color: #d6f5ff !important;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Left (logout) and right (back) containers */
+.header-left,
+.header-right {
+  width: 120px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Header Buttons: Back and Logout */
+.header-btn {
+  background-color: var(--wood-color) !important;
+  color: white !important;
+  font-weight: bold;
+  border: 2px solid var(--wood-color) !important;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.header-btn:hover {
+  background-color: var(--wood-hover) !important;
+  color: var(--wood-color) !important;
+  border-color: var(--wood-color) !important;
+}
+
+/* ====== Login page background ====== */
+.login-background {
+  background-image: url('../images/images10.jpg'); /* Ensure correct path */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Enlarged login card container */
+.login-card {
+  width: 450px;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.product-bg {
+  background-image: url('/images/products-bg.jpg'); /* Make sure this matches your actual file name */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Login card title bar (wood-themed) */
+.login-card .ant-card-head {
+  background-color: #A0522D;
+  color: white;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  border-bottom: 2px solid var(--wood-color);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* ====== Login Button Styling ====== */
+.wood-button {
+  background-color: var(--wood-color) !important;
+  border-color: var(--wood-color) !important;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 6px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.wood-button:hover {
+  background-color: var(--wood-hover) !important;
+  color: var(--wood-color) !important;
+  border: 2px solid var(--wood-color) !important;
+}
+
+/* ====== Input and select field styling ====== */
+.login-card .ant-input,
+.login-card .ant-select-selector {
+  border: 2px solid #A0522D !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-weight: bold;
+}
+
+/* Input focus border */
+.login-card .ant-input:focus,
+.login-card .ant-input-focused,
+.login-card .ant-select-focused .ant-select-selector {
+  border-color: var(--wood-color) !important;
+  box-shadow: 0 0 0 2px rgba(139, 69, 19, 0.2) !important;
+}
+
+/* Select arrow icon */
+.login-card .ant-select-arrow {
+  color: var(--wood-color);
+}
+
+/* ====== Responsive layout ====== */
+@media (max-width: 500px) {
+  .login-card {
+    width: 90%;
+    padding: 20px;
+  }
+.billing-background {
+  background-image: url('/images/bg3.jpeg'); /* place your image in public folder */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+  .app-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-left,
+  .header-right {
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 10px;
+  }
+
+  .header-title {
+    margin-top: 10px;
+  }
+}
+
+/* Optional center container utility */
+.center-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+/* ====== Dashboard page styling ====== */
+.dashboard {
+  background-image: url('../images/bg.jpg');
+  min-height: 100vh;
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Common page content container */
+.page-container {
+  padding: 40px;
+  min-height: 100vh;
+  background-color: #fdf5e6; /* light parchment */
+}
+
+/* Page-specific header */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #fff8dc;
+  border-bottom: 2px solid #deb887;
+  margin-bottom: 20px;
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+/* ====== Black Theme for Back & Logout Buttons ====== */
+.black-button {
+  background-color: black !important;
+  color: white !important;
+  font-weight: bold;
+  border: 2px solid black !important;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover: white background, black text */
+.black-button:hover {
+  background-color: white !important;
+  color: black !important;
+  border-color: black !important;
+}
+.user-bg {
+  background-image: url('../images/images2.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+.category-bg {
+  
+  background-image: url('/images/images3.jpg'); /* Place a suitable image in public/images */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+.product-bg {
+  background-image: url('/images/pro.jpg'); /* Replace with your path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+/* Style the table header row */
+.custom-user-table .ant-table-thead > tr > th {
+  background-color: #ccf6bc; /* light green background */
+  color: #333;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #b7b7b7;
+}
+
+/* Optional: center and style the cell content */
+.custom-user-table .ant-table-tbody > tr > td {
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+/* Make the action buttons column look consistent */
+.custom-user-table .ant-table-tbody > tr > td .ant-btn-link {
+  padding: 0 6px;
+}
+
+
+/* Table header background color inside Manage Categories */
+.ant-table-thead > tr > th {
+  background-color: #f6ac7b !important; /* light wood tone */
+  color: #333;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+/* Optional: center and clean up body cells */
+.ant-table-tbody > tr > td {
+  text-align: center;
+  border: 1px solid #eee;
+}
+/* ViewSales.css */
+
+.section {
+  margin-bottom: 60px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fafafa;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.section h3 {
+  margin-bottom: 16px;
+  font-weight: 600;
+  color: #444;
+  border-left: 4px solid #1677ff;
+  padding-left: 12px;
+}
+
+.chart-container {
+  margin-top: 20px;
+  height: 300px;
+}
+/* Header cells */
+.custom-header {
+  background-color: white !important; /* Remove box color */
+  color: black !important;            /* Make text black */
+  font-weight: bold;
+  text-align: center;
+  font-size: 20px;
+  border: 1px solid black !important; /* Black border for header cells */
+}
+
+/* Body cells */
+.ant-table-tbody > tr > td {
+  border: 1px solid black !important; /* Black border for all table data cells */
+}
+
+
